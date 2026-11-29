@@ -2,6 +2,15 @@
 
 Installers for each version are available on the [Releases page](https://github.com/datacg/startstudio/releases). Installed copies can update through **Check for updates** in the application.
 
+## 2.2.0 (November 2026)
+
+- **Folders among your links.** Inside a collection, subcollections are now called folders, and they sit among your links instead of in a separate block at the top. Put a folder in any position and in any section. The start of the page still shows your collections.
+- **Drag folders and links around each other.** In the editor, drop a folder on the edge of a link or of another folder to place it before or after, or on a section's title to put it in that section. A link dropped on the middle of a folder goes inside it, and on its edges it goes before or after.
+- **Without dragging.** The folder window and **Move to…** have a **Section** field. In **Content → Collections and links**, the tree shows folders and links in the same order as the page, and the arrow keys on a handle move them.
+- **Duplicate** puts a copy of a folder right after the original, in the same section. **A–Z** and **Z–A** list folders first and then links, each by name.
+- Pages saved with this version still open in 2.1.0. If 2.1.0 saves them, folders keep their contents but go back to the top of their collection.
+- Saving is sturdier: an edit is scheduled for saving before the page is redrawn, and a save tries again for a moment when Windows briefly holds a file, for example while an antivirus scans it.
+
 ## 2.1.0 (November 2026)
 
 - **A tidier top of the page.** The buttons at the top share one size, and the clock has the same box as a button. Your shortcuts, the clock, and the search box line up with the last column of cards. The page picker is gone from the top: switch pages with **My pages** in the app, or press **Ctrl+K** and type the page's name.
