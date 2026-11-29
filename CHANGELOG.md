@@ -2,6 +2,17 @@
 
 Installers for each version are available on the [Releases page](https://github.com/datacg/startstudio/releases). Installed copies can update through **Check for updates** in the application.
 
+## 2.4.0 (December 2026)
+
+- **Everything is a folder.** Collections are now called folders, like the ones inside them. They were always the same thing, so the start of the page and every level now use one name.
+- **Folders stand out from links.** Folder cards have a tinted background, a border in the accent color, and a folder mark on the corner of their icon, so a folder never looks like a link that uses the same symbol or favicon.
+- **Actions at the top.** In the editor, **New link**, **New folder**, and **New section** sit in the header, next to **Help** and **Browser**, on the same grid as the cards. Outside the editor, **Open all** is there too, inside a folder. On narrow windows, the buttons wrap onto a second line.
+- **Your page's name as its title.** With **Show introduction** turned off, the **Name / brand** shows as the title at the top of the page. It also shows in place of the logo when there's no logo.
+- **Your page's name at the start of the trail.** Inside a folder and in search results, the path back starts with your page's name instead of "All folders".
+- **Less to set up.** The "Your collections" heading and its settings are gone, so the folders start right below the top of the page.
+- **A shorter footer.** The site link sits next to the author's name, and the product is named DATACG Start Studio, as in the Microsoft Store.
+- Search understands `folder:name`, and `col:name` still works. Pages saved with this version still open in 2.3.0.
+
 ## 2.3.0 (November 2026)
 
 - **Sections on the start of the page.** In the editor, **New section** next to **New collection** splits your collections under titles, the same way sections already split the links inside a collection. Drag a collection onto a section, or choose one in **Move to…** or in the collection window. The pencil on "No section" gives the loose collections a name, and deleting a section keeps its collections, with **Undo**.
