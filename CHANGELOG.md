@@ -2,6 +2,16 @@
 
 Installers for each version are available on the [Releases page](https://github.com/datacg/startstudio/releases). Installed copies can update through **Check for updates** in the application.
 
+## 2.1.0 (November 2026)
+
+- **A tidier top of the page.** The buttons at the top share one size, and the clock has the same box as a button. Your shortcuts, the clock, and the search box line up with the last column of cards. The page picker is gone from the top: switch pages with **My pages** in the app, or press **Ctrl+K** and type the page's name.
+- **Arrange your top shortcuts.** In the editor, drag a shortcut along the bar to change its place, or use the arrows in **Content → Top shortcuts**. The ✕ on a shortcut's corner takes it off the top, and the link stays in its collection. The notice offers **Undo**. With several links selected, **Add to shortcuts** or **Remove from shortcuts** works on all of them. Symbols and emoji now sit in the center of their box.
+- **A way back from search.** Search results show the path from **All collections**, also when you search from the start of the page. Click a level, or press Esc, to clear the search.
+- **Watch several terms on one link.** Type each term and press Enter or a semicolon. You're notified when any of them appears or disappears, and the notice says which one. A comma stays part of the term, so a value such as "1,5 mg" isn't split. You can watch up to 10 terms per link.
+- **Stop watching in one click.** **Notifications → Watched links** has **Stop watching** next to each link, with **Undo** in the same window. The rule and its notifications are kept, so turning it back on restores everything.
+- **Simpler sections.** Every section title looks like "No section", with no line under it. Each section has a pencil, for its name and its **Position** (to move it without dragging), and a trash can, with Undo. The pencil on "No section" gives the loose links a name, and they become a section at the top.
+- Pages saved with this version still open in 2.0.0. If 2.0.0 saves them, the shortcut order and any watch terms after the first one are lost.
+
 ## 2.0.0 — November 2026
 
 - **Sections inside a collection.** Split a collection's links under titles, such as "Documentation" and "Tools", without adding another level to click through. Use **New section** in an open collection, then drag links onto a section's title. The **Section** field in the link window and in **Move to…** does the same. Drag a section's title to reorder it, or use **Move up** and **Move down** in its ⋯ menu. Deleting a section keeps its links.
