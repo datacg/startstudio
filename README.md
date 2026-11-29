@@ -4,7 +4,7 @@
 
 A visual editor for personal start pages, developed by **Juliano Oliveira / DATACG**.
 
-Organize your links into collections, with folders among the links as many levels deep as you need, split a collection into sections, move links by dragging their cards or several at once, find anything with the Ctrl+K command palette, sort them from A to Z, spot duplicate and broken links, customize symbols, emojis, favicons, and appearance, and use your saved HTML pages offline. Watch a link's page, and Start Studio notifies you when it changes or when one of the terms you choose appears on it or disappears from it. The interface is available in Brazilian Portuguese, US English, Danish, and Italian. New installations start empty, with no personal links or data.
+Organize your links into collections, with folders among the links as many levels deep as you need, split the start of the page and each collection into sections, move links and collections by dragging their cards or several at once, open all the links of a collection in tabs, find anything with the Ctrl+K command palette, sort them from A to Z, spot duplicate and broken links, customize symbols, emojis, favicons, and appearance, and use your saved HTML pages offline. Watch a link's page, and Start Studio notifies you when it changes or when one of the terms you choose appears on it or disappears from it. The interface is available in Brazilian Portuguese, US English, Danish, and Italian. New installations start empty, with no personal links or data.
 
 ## Download for Windows
 

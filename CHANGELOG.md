@@ -2,6 +2,14 @@
 
 Installers for each version are available on the [Releases page](https://github.com/datacg/startstudio/releases). Installed copies can update through **Check for updates** in the application.
 
+## 2.3.0 (November 2026)
+
+- **Sections on the start of the page.** In the editor, **New section** next to **New collection** splits your collections under titles, the same way sections already split the links inside a collection. Drag a collection onto a section, or choose one in **Move to…** or in the collection window. The pencil on "No section" gives the loose collections a name, and deleting a section keeps its collections, with **Undo**.
+- **Open all links.** Inside a collection, **Open all** opens each of its links in a new tab. With more than 12 links, Start Studio asks first. While editing, it's in the collection's **⋯** menu, and in the **Ctrl+K** palette. In a browser, allow pop-ups for your page if only the first tab opens.
+- **Select collections and folders too.** Ctrl+click or Shift+click collections and folders, or use **Select** in their **⋯** menu, to move several at once, also together with links. Deleting collections asks first and says how many folders and links go with them, and the notice offers **Undo**.
+- **Buttons that line up.** The buttons at the top, the clock, and the collection actions share one width and line up with the card columns. Card padding and heights follow the same spacing scale.
+- Pages with sections on the start of the page are saved in a new format, and 2.2.0 won't open them. Pages without those sections still open in 2.2.0.
+
 ## 2.2.0 (November 2026)
 
 - **Folders among your links.** Inside a collection, subcollections are now called folders, and they sit among your links instead of in a separate block at the top. Put a folder in any position and in any section. The start of the page still shows your collections.
