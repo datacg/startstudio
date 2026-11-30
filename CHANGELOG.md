@@ -2,6 +2,16 @@
 
 Installers for each version are available on the [Releases page](https://github.com/datacg/startstudio/releases). Installed copies can update through **Check for updates** in the application.
 
+## 2.5.0 (December 2026)
+
+- **Sync with Google Drive.** Connect your Google account under **App settings** (the gear), and your pages stay the same on every computer where you connect it, always up to date. Each change follows a few seconds after it's saved. Your pages are kept in a hidden folder of your Google Drive that only Start Studio can access. If the same page changed on two computers, the changes are combined, so a link added on each one stays on both. The first time, if this computer and Drive both have pages, you choose: **Combine both**, **Use the ones on Drive**, or **Use the ones on this computer**. Without an account, everything stays in the folder you chose, as before.
+- **Changes made outside the app.** If the files in your pages folder change outside Start Studio, for example in a OneDrive folder, the app notices and reloads your pages.
+- **Colors for folders and for links.** In **Appearance → Folders and links**, give folder cards and link cards their own background, border, text color, border width, and transparency. A note shows the text contrast and warns when it gets too low, and **Use the page colors** undoes your choices.
+- **Smaller pictures.** Logos and background images are converted to WebP and kept within 100 KB and 400 KB, so your pages stay light to save and sync. You can now choose pictures of up to 20 MB.
+- **A quieter header.** Help is now the **?** icon, and Notifications sits at the far right, as in Drive Studio. A cloud icon appears next to them only when the sync needs you.
+- **The window opens maximized** the first time and then remembers its size and place.
+- **No more jumping.** The page and the side panel no longer shift when a scrollbar appears.
+
 ## 2.4.0 (December 2026)
 
 - **Everything is a folder.** Collections are now called folders, like the ones inside them. They were always the same thing, so the start of the page and every level now use one name.

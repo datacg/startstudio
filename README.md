@@ -4,7 +4,7 @@
 
 A visual editor for personal start pages, developed by **Juliano Oliveira / DATACG**.
 
-Organize your links into folders, as many levels deep as you need, split the start of the page and each folder into sections, move links and folders by dragging their cards or several at once, open all the links of a folder in tabs, find anything with the Ctrl+K command palette, sort them from A to Z, spot duplicate and broken links, customize symbols, emojis, favicons, and appearance, and use your saved HTML pages offline. Watch a link's page, and Start Studio notifies you when it changes or when one of the terms you choose appears on it or disappears from it. The interface is available in Brazilian Portuguese, US English, Danish, and Italian. New installations start empty, with no personal links or data.
+Organize your links into folders, as many levels deep as you need, split the start of the page and each folder into sections, move links and folders by dragging their cards or several at once, open all the links of a folder in tabs, find anything with the Ctrl+K command palette, sort them from A to Z, spot duplicate and broken links, customize symbols, emojis, favicons, and appearance, use your saved HTML pages offline, and keep them in sync on every computer through your Google Drive. Watch a link's page, and Start Studio notifies you when it changes or when one of the terms you choose appears on it or disappears from it. The interface is available in Brazilian Portuguese, US English, Danish, and Italian. New installations start empty, with no personal links or data.
 
 ## Download for Windows
 
@@ -43,7 +43,7 @@ This repository contains product information and distribution files only. The in
 
 ## Privacy
 
-Start Studio does not require an account and does not collect usage data. If you show your most used links, the count stays on your device. When it opens, it checks GitHub for a new version; you can turn this off under App settings, behind the gear at the top of the window. If you turn on **Watch this page** for a link, the app downloads that page at the interval you choose, directly from the website, to compare its text. Otherwise, it connects to the internet only when you ask it to: to download favicons for your links, to check your links with **Check links**, or to check for updates. Your pages work offline, with images embedded in the HTML files.
+Start Studio does not require an account and does not collect usage data. If you connect a Google account to sync, your pages are stored in a hidden app folder of your own Google Drive, which only Start Studio can access; Start Studio asks only for that folder and your e-mail address, and you can disconnect at any time under App settings. If you show your most used links, the count stays on your device. When it opens, it checks GitHub for a new version; you can turn this off under App settings, behind the gear at the top of the window. If you turn on **Watch this page** for a link, the app downloads that page at the interval you choose, directly from the website, to compare its text. Otherwise, it connects to the internet only when you ask it to: to download favicons for your links, to check your links with **Check links**, or to check for updates. Your pages work offline, with images embedded in the HTML files.
 
 ## Built with
 
